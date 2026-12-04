@@ -1,0 +1,1076 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nandan Kirana Sahayak — WhatsApp Bot Prototype</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a6eab22f4ce137d6===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'whatsapp-wallpaper': '#EFEAE2',
+        'bubble-outgoing': '#D9FDD3',
+        'bubble-incoming': '#FFFFFF',
+        'whatsapp-accent': '#25D366',
+        'rebate-gold': '#D97707',
+        'light-primary': '#00453D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#075E54',
+        'light-on-primary-container': '#8DD5C8',
+        'light-secondary': '#006B5F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#8CF1E1',
+        'light-on-secondary-container': '#006F64',
+        'light-tertiary': '#5F3000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#814400',
+        'light-on-tertiary-container': '#FFB981',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAF8',
+        'light-on-background': '#191C1B',
+        'light-surface': '#F7FAF8',
+        'light-surface-dim': '#D8DBD9',
+        'light-surface-bright': '#F7FAF8',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F2',
+        'light-surface-container': '#ECEEEC',
+        'light-surface-container-high': '#E6E9E7',
+        'light-surface-container-highest': '#E0E3E1',
+        'light-on-surface': '#191C1B',
+        'light-surface-variant': '#DAE5E1',
+        'light-on-surface-variant': '#3F4946',
+        'light-outline': '#6F7976',
+        'light-outline-variant': '#BEC9C5',
+        'light-inverse-surface': '#2D3130',
+        'light-inverse-on-surface': '#EFF1EF',
+        'light-inverse-primary': '#8CD4C7',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#8CD4C7',
+        'dark-on-primary': '#003731',
+        'dark-primary-container': '#075E54',
+        'dark-on-primary-container': '#8DD5C8',
+        'dark-secondary': '#72D8C8',
+        'dark-on-secondary': '#003731',
+        'dark-secondary-container': '#34A192',
+        'dark-on-secondary-container': '#000705',
+        'dark-tertiary': '#FFB77D',
+        'dark-on-tertiary': '#4D2600',
+        'dark-tertiary-container': '#814400',
+        'dark-on-tertiary-container': '#FFB981',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101413',
+        'dark-on-background': '#E0E3E1',
+        'dark-surface': '#101413',
+        'dark-surface-dim': '#101413',
+        'dark-surface-bright': '#363A39',
+        'dark-surface-container-lowest': '#0B0F0E',
+        'dark-surface-container-low': '#191C1B',
+        'dark-surface-container': '#1D201F',
+        'dark-surface-container-high': '#272B2A',
+        'dark-surface-container-highest': '#323634',
+        'dark-on-surface': '#E0E3E1',
+        'dark-surface-variant': '#3F4946',
+        'dark-on-surface-variant': '#BEC9C5',
+        'dark-outline': '#899390',
+        'dark-outline-variant': '#3F4946',
+        'dark-inverse-surface': '#E0E3E1',
+        'dark-inverse-on-surface': '#2D3130',
+        'dark-inverse-primary': '#1C695F',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'page-margin': '12px',
+      },
+      fontFamily: {
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'bubble-enter': '180ms',
+        'sheet-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'bubble-enter': '0ms',
+        'sheet-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'bubble-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    @keyframes bubbleIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-bubble {
+      animation: bubbleIn 180ms cubic-bezier(0.2, 0, 0, 1) forwards;
+    }
+    /* Subtle WhatsApp-style dot pattern on wallpaper */
+    .wa-bg-pattern {
+      background-image: radial-gradient(rgba(7, 94, 84, 0.06) 1px, transparent 1px);
+      background-size: 16px 16px;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Root Phone Chat Container -->
+  <div class="w-full max-w-[390px] mx-auto min-h-screen flex flex-col bg-whatsapp-wallpaper wa-bg-pattern relative shadow-md">
+
+    <!-- Sticky WhatsApp Business Header -->
+    <header class="sticky top-0 z-30 bg-light-primary-container text-light-on-primary px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm shadow-sm">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <div class="relative shrink-0">
+          <div class="w-10 h-10 rounded-full bg-light-surface-container-lowest text-light-primary flex items-center justify-center font-headline text-headline-md">
+            N
+          </div>
+          <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Online" class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-whatsapp-accent border-2 border-light-primary-container"></span>
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-gutter-xs">
+            <h1 data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary truncate">Nandan Kirana Sahayak</h1>
+            <span class="material-symbols-outlined text-whatsapp-accent text-body-md shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" title="Verified NCPL Business Account">verified</span>
+          </div>
+          <p id="header-subtitle" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary-container truncate">
+            NCPL GT-Exclusive · 24h Distributor Delivery
+          </p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-xs shrink-0">
+        <button type="button" onclick="openDistributorAlertModal()" id="alert-badge-btn" aria-label="View Distributor Alerts" class="relative inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-primary hover:bg-light-primary transition-colors duration-state-change" title="Distributor Alert Log">
+          <span class="material-symbols-outlined text-headline-md">notifications_active</span>
+          <span id="alert-count-badge" class="hidden absolute -top-0.5 -right-0.5 min-w-4 h-4 px-gutter-xs rounded-full bg-rebate-gold text-light-on-primary font-label text-label-sm items-center justify-center tabular-nums">0</span>
+        </button>
+        <button type="button" onclick="resetConversation()" aria-label="Restart chat" class="inline-flex items-center justify-center w-9 h-9 rounded-full text-light-on-primary hover:bg-light-primary transition-colors duration-state-change" title="Restart Demo">
+          <span class="material-symbols-outlined text-headline-md">refresh</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Active Context Strip (Shows mapped distributor & rebate once onboarded) -->
+    <div id="context-strip" class="hidden sticky top-[56px] z-20 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-md py-gutter-xs flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-xs min-w-0">
+        <span class="material-symbols-outlined text-light-primary text-body-md shrink-0">storefront</span>
+        <span id="context-shop-dist" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface truncate"></span>
+      </div>
+      <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="shrink-0 inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm tabular-nums">
+        +1.5% Rebate
+      </span>
+    </div>
+
+    <!-- Scrollable Chat Stream -->
+    <main id="chat-stream" class="flex-1 overflow-y-auto px-gutter-md py-gutter-md flex flex-col gap-gutter-sm pb-gutter-xl">
+      <!-- Date Pill -->
+      <div class="flex justify-center my-gutter-xs">
+        <span class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant font-label text-label-sm shadow-sm">
+          TODAY · NCPL KIRANA DIRECT
+        </span>
+      </div>
+      <!-- Dynamic messages render here -->
+    </main>
+
+    <!-- Typing Indicator -->
+    <div id="typing-indicator" class="hidden px-gutter-md pb-gutter-sm">
+      <div class="inline-flex items-center gap-gutter-xs bg-bubble-incoming text-light-on-surface-variant px-gutter-md py-gutter-sm rounded-md shadow-sm">
+        <span class="w-1.5 h-1.5 rounded-full bg-light-primary animate-pulse"></span>
+        <span class="w-1.5 h-1.5 rounded-full bg-light-primary animate-pulse"></span>
+        <span class="w-1.5 h-1.5 rounded-full bg-light-primary animate-pulse"></span>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm ml-gutter-xs">Nandan Sahayak is typing...</span>
+      </div>
+    </div>
+
+    <!-- Bottom Quick-Suggestion Chips + Composer -->
+    <footer class="sticky bottom-0 z-20 bg-whatsapp-wallpaper border-t border-light-outline-variant px-gutter-sm py-gutter-sm flex flex-col gap-gutter-sm">
+      <!-- Contextual Quick Chips -->
+      <div id="quick-chips" class="flex items-center gap-gutter-xs overflow-x-auto no-scrollbar px-gutter-xs">
+        <!-- Populated dynamically based on conversation step -->
+      </div>
+
+      <!-- WhatsApp Input Bar -->
+      <form id="chat-form" onsubmit="handleFormSubmit(event)" class="flex items-center gap-gutter-sm">
+        <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex-1 flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest border border-light-outline-variant">
+          <span class="material-symbols-outlined text-title-md text-light-on-surface-variant shrink-0" aria-hidden="true">chat_bubble_outline</span>
+          <input id="chat-input" type="text" autocomplete="off" placeholder="Type Hi, Shop &amp; Pin Code, or QR code..." class="w-full bg-transparent border-0 p-0 text-light-on-surface font-body text-body-md focus:ring-0 focus:outline-none">
+        </label>
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="submit" aria-label="Send message" class="shrink-0 inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-primary-container text-light-on-primary transition-colors duration-state-change hover:bg-light-primary active:scale-95">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">send</span>
+        </button>
+      </form>
+    </footer>
+
+    <!-- Interactive Bottom Sheet: GT-Exclusive Catalog -->
+    <div id="catalog-sheet" class="hidden fixed inset-0 z-40 flex items-end justify-center bg-light-scrim/50">
+      <div class="w-full max-w-[390px] bg-light-surface-container-lowest rounded-t-lg shadow-lg flex flex-col max-h-[85vh] animate-bubble">
+        <div class="px-gutter-lg py-gutter-md border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm bg-light-primary-container text-light-on-primary rounded-t-lg">
+          <div>
+            <h2 id="catalog-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-primary">GT-Exclusive Catalog</h2>
+            <p id="catalog-subtitle" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary-container">Kirana-only packs · Barred from Quick Commerce</p>
+          </div>
+          <button type="button" onclick="closeCatalogSheet()" aria-label="Close catalog" class="w-8 h-8 rounded-full flex items-center justify-center text-light-on-primary hover:bg-light-primary">
+            <span class="material-symbols-outlined text-headline-md">close</span>
+          </button>
+        </div>
+
+        <div id="catalog-items" class="flex-1 overflow-y-auto p-gutter-md flex flex-col gap-gutter-md">
+          <!-- SKU Cards injected here -->
+        </div>
+
+        <!-- Cart Summary Footer -->
+        <div class="p-gutter-md border-t border-light-outline-variant bg-light-surface-container-low flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Invoice Subtotal</span>
+            <span id="cart-subtotal" class="font-mono text-title-md text-light-on-surface tabular-nums">₹0</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-secondary">+1.5% Velocity &amp; Freshness Rebate</span>
+            <span id="cart-rebate" class="font-mono text-mono-sm text-light-secondary tabular-nums">₹0.00</span>
+          </div>
+          <button id="confirm-cart-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" disabled onclick="confirmCatalogOrder()" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container disabled:opacity-40 disabled:pointer-events-none">
+            <span data-design-text-token="label-lg" id="confirm-cart-label">Select packs to order</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Interactive Bottom Sheet: Distributor Alert Preview -->
+    <div id="alert-modal" class="hidden fixed inset-0 z-50 flex items-end justify-center bg-light-scrim/50">
+      <div class="w-full max-w-[390px] bg-light-surface-container-lowest rounded-t-lg shadow-lg flex flex-col max-h-[80vh] animate-bubble">
+        <div class="px-gutter-lg py-gutter-md border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm bg-light-tertiary-container text-light-on-tertiary-container rounded-t-lg">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-headline-md">local_shipping</span>
+            <div>
+              <h2 data-design-text-token="headline-md" class="font-headline text-headline-md">Distributor Dispatch Alerts</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm">Instant WhatsApp alerts routed to local stockist</p>
+            </div>
+          </div>
+          <button type="button" onclick="closeDistributorAlertModal()" aria-label="Close alerts" class="w-8 h-8 rounded-full flex items-center justify-center hover:bg-light-tertiary">
+            <span class="material-symbols-outlined text-headline-md">close</span>
+          </button>
+        </div>
+        <div id="alert-list" class="flex-1 overflow-y-auto p-gutter-md flex flex-col gap-gutter-md">
+          <p class="font-body text-body-md text-light-on-surface-variant text-center py-gutter-xl">
+            No orders confirmed yet. Place an order to trigger an instant distributor dispatch alert.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    // --- NCPL Domain Data ---
+    const SKUS = [
+      {
+        id: 'chivda45',
+        nameEn: 'Nandan Masala Chivda ₹45',
+        nameHi: 'नंदन मसाला चिवड़ा ₹45',
+        packEn: 'GT-Exclusive Master Box · 24 packs/box',
+        packHi: 'GT-एक्सक्लूसिव मास्टर बॉक्स · 24 पैक/बॉक्स',
+        price: 960,
+        margin: '12.5%',
+        highlightEn: 'Includes ₹5–₹7 QR Cashback inside',
+        highlightHi: 'अंदर ₹5–₹7 QR कैशबैक कोड'
+      },
+      {
+        id: 'namkeen20',
+        nameEn: 'Nandan Assorted Namkeen ₹20 Counter Strip',
+        nameHi: 'नंदन असॉर्टेड नमकीन ₹20 काउंटर स्ट्रिप',
+        packEn: '40 packs per strip',
+        packHi: '40 पैक प्रति स्ट्रिप',
+        price: 700,
+        margin: '13.0%',
+        highlightEn: 'High-turn kirana counter hanger',
+        highlightHi: 'तेज़ बिक्री वाला काउंटर हैंगर'
+      },
+      {
+        id: 'sev50',
+        nameEn: 'Nandan Crispy Sev & Bhujia ₹50 Combo Box',
+        nameHi: 'नंदन क्रिस्पी सेव और भुजिया ₹50 कॉम्बो बॉक्स',
+        packEn: '20 packs per box',
+        packHi: '20 पैक प्रति बॉक्स',
+        price: 880,
+        margin: '12.0%',
+        highlightEn: 'Barred from quick commerce apps',
+        highlightHi: 'क्विक कॉमर्स ऐप्स से पूरी तरह बाहर'
+      },
+      {
+        id: 'masalaKit',
+        nameEn: 'Nandan Core Kitchen Masala Starter Kit',
+        nameHi: 'नंदन कोर किचन मसाला स्टार्टर किट',
+        packEn: '₹60–₹350 Packs · Assorted 12-unit pack',
+        packHi: '₹60–₹350 पैक · असॉर्टेड 12-यूनिट पैक',
+        price: 2400,
+        margin: '14.0%',
+        highlightEn: 'Complete daily kitchen spice mix',
+        highlightHi: 'दैनिक रसोई मसालों का पूरा पैक'
+      },
+      {
+        id: 'beverageJar',
+        nameEn: 'Nandan Health Beverage Family Jar (₹290 MRP)',
+        nameHi: 'नंदन हेल्थ बेवरेज फैमिली जार (₹290 MRP)',
+        packEn: '6 jars per case',
+        packHi: '6 जार प्रति केस',
+        price: 1450,
+        margin: '15.0%',
+        highlightEn: 'Highest GT margin SKU',
+        highlightHi: 'सबसे ज़्यादा GT मार्जिन वाला पैक'
+      }
+    ];
+
+    const DISTRIBUTOR_MAP = {
+      '411001': { name: 'Shree Ganesh Agencies, Pune', phone: '+91 98220 41101', eta: 'Within 18 hrs' },
+      '302001': { name: 'Jaipur Foods & Distributors', phone: '+91 98290 30201', eta: 'Within 20 hrs' }
+    };
+
+    // --- App State ---
+    let state = {
+      lang: 'en', // 'en' | 'hi'
+      step: 'lang_select', // 'lang_select' | 'onboarding_shop' | 'onboarding_pin' | 'main_menu' | 'qr_cashback'
+      shopName: '',
+      pinCode: '',
+      distributor: null,
+      cart: {},
+      lastOrder: [
+        { skuId: 'chivda45', qty: 2 },
+        { skuId: 'namkeen20', qty: 1 }
+      ],
+      usedQrCodes: new Set(['NCPL0001']),
+      accruedRebate: 142.50,
+      cashbackTotal: 0,
+      orders: [
+        {
+          id: 'NCPL-8421',
+          items: [{ skuId: 'chivda45', qty: 2 }, { skuId: 'namkeen20', qty: 1 }],
+          total: 2620,
+          rebate: 39.30,
+          statusEn: 'Out for Delivery · Dispatched 08:30 AM',
+          statusHi: 'डिलीवरी के लिए निकला · सुबह 08:30 बजे रवाना'
+        }
+      ],
+      alerts: []
+    };
+
+    // --- Helpers ---
+    function nowTime() {
+      const d = new Date();
+      return d.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+    }
+
+    function formatINR(num) {
+      return '₹' + Number(num).toLocaleString('en-IN', { maximumFractionDigits: 2 });
+    }
+
+    function t(en, hi) {
+      return state.lang === 'hi' ? hi : en;
+    }
+
+    function scrollToBottom() {
+      const stream = document.getElementById('chat-stream');
+      setTimeout(() => {
+        stream.scrollTop = stream.scrollHeight;
+      }, 40);
+    }
+
+    // --- Render Message Bubbles ---
+    function addUserBubble(text) {
+      const stream = document.getElementById('chat-stream');
+      const wrapper = document.createElement('div');
+      wrapper.className = 'flex justify-end animate-bubble';
+      wrapper.innerHTML = `
+        <div class="max-w-[82%] bg-bubble-outgoing text-light-on-surface px-gutter-md py-gutter-sm rounded-md rounded-tr-sm shadow-sm">
+          <p data-design-text-token="body-md" class="font-body text-body-md whitespace-pre-line">${escapeHtml(text)}</p>
+          <div class="flex items-center justify-end gap-gutter-xs mt-gutter-xs">
+            <span class="font-body text-label-sm text-light-on-surface-variant tabular-nums">${nowTime()}</span>
+            <span class="material-symbols-outlined text-light-secondary text-body-sm">done_all</span>
+          </div>
+        </div>
+      `;
+      stream.appendChild(wrapper);
+      scrollToBottom();
+    }
+
+    function addBotBubble(htmlContent, buttons = []) {
+      const stream = document.getElementById('chat-stream');
+      const wrapper = document.createElement('div');
+      wrapper.className = 'flex flex-col items-start gap-gutter-xs max-w-[88%] animate-bubble';
+
+      let buttonsHtml = '';
+      if (buttons.length > 0) {
+        buttonsHtml = `<div class="w-full flex flex-col gap-gutter-xs mt-gutter-xs">` +
+          buttons.map(btn => `
+            <button
+              type="button"
+              onclick="${btn.onclick}"
+              class="w-full bg-light-surface-container-lowest hover:bg-light-surface-variant text-light-primary border border-light-outline-variant rounded-md px-gutter-md py-gutter-sm flex items-center justify-center gap-gutter-sm font-label text-label-lg shadow-sm transition-colors duration-state-change active:scale-[0.99]"
+            >
+              ${btn.icon ? `<span class="material-symbols-outlined text-title-md">${btn.icon}</span>` : ''}
+              <span data-design-text-token="label-lg">${btn.label}</span>
+            </button>
+          `).join('') +
+        `</div>`;
+      }
+
+      wrapper.innerHTML = `
+        <div class="w-full bg-bubble-incoming text-light-on-surface px-gutter-md py-gutter-sm rounded-md rounded-tl-sm shadow-sm">
+          <div class="font-body text-body-md space-y-gutter-xs">${htmlContent}</div>
+          <div class="flex items-center justify-end mt-gutter-xs">
+            <span class="font-body text-label-sm text-light-on-surface-variant tabular-nums">${nowTime()}</span>
+          </div>
+        </div>
+        ${buttonsHtml}
+      `;
+      stream.appendChild(wrapper);
+      scrollToBottom();
+    }
+
+    function showBotReply(htmlContent, buttons = [], chips = []) {
+      const typing = document.getElementById('typing-indicator');
+      typing.classList.remove('hidden');
+      scrollToBottom();
+      setTimeout(() => {
+        typing.classList.add('hidden');
+        addBotBubble(htmlContent, buttons);
+        renderQuickChips(chips);
+      }, 320);
+    }
+
+    function renderQuickChips(chips) {
+      const container = document.getElementById('quick-chips');
+      if (!chips || chips.length === 0) {
+        container.innerHTML = '';
+        return;
+      }
+      container.innerHTML = chips.map(c => `
+        <button
+          type="button"
+          onclick="${c.onclick}"
+          class="shrink-0 px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-primary font-label text-label-sm hover:bg-light-surface-variant transition-colors duration-state-change shadow-sm"
+        >
+          ${c.label}
+        </button>
+      `).join('');
+    }
+
+    function escapeHtml(str) {
+      return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    }
+
+    // --- Conversation Flow ---
+    function initConversation() {
+      const stream = document.getElementById('chat-stream');
+      stream.innerHTML = `
+        <div class="flex justify-center my-gutter-xs">
+          <span class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface-variant font-label text-label-sm shadow-sm">
+            TODAY · NCPL KIRANA DIRECT
+          </span>
+        </div>
+      `;
+      addUserBubble('Hi');
+      addBotBubble(
+        `<p><strong>Namaste! 🙏 Welcome to Nandan Kirana Sahayak</strong> (Nandan Consumer Products Limited).</p>
+         <p>Order <strong>Kirana-Exclusive (GT) packs</strong> directly on WhatsApp—fulfilled within <strong>24 hours by your authorized local NCPL distributor</strong>, with an automatic <strong>+1.5% Velocity Rebate</strong>.</p>
+         <p>Please choose your preferred language / कृपया अपनी भाषा चुनें:</p>`,
+        [
+          { label: 'English', icon: 'translate', onclick: "selectLanguage('en')" },
+          { label: 'हिन्दी (Hindi)', icon: 'translate', onclick: "selectLanguage('hi')" }
+        ]
+      );
+      renderQuickChips([
+        { label: 'English', onclick: "selectLanguage('en')" },
+        { label: 'हिन्दी (Hindi)', onclick: "selectLanguage('hi')" }
+      ]);
+    }
+
+    function resetConversation() {
+      state.lang = 'en';
+      state.step = 'lang_select';
+      state.shopName = '';
+      state.pinCode = '';
+      state.distributor = null;
+      state.cart = {};
+      document.getElementById('context-strip').classList.add('hidden');
+      initConversation();
+    }
+
+    function selectLanguage(lang) {
+      state.lang = lang;
+      addUserBubble(lang === 'hi' ? 'हिन्दी (Hindi)' : 'English');
+      state.step = 'onboarding_shop';
+
+      showBotReply(
+        t(
+          `<p>Great! Let's link your store to your local NCPL distributor.</p>
+           <p>Please enter your <strong>Shop Name</strong> and <strong>6-digit Pin Code</strong> (e.g. <em>Laxmi Kirana, 411001</em>), or tap a sample store below to test:</p>`,
+          `<p>बढ़िया! आइए आपकी दुकान को आपके नज़दीकी NCPL डिस्ट्रीब्यूटर से जोड़ते हैं।</p>
+           <p>कृपया अपनी <strong>दुकान का नाम</strong> और <strong>6-अंकों का पिन कोड</strong> लिखें (जैसे <em>लक्ष्मी किराना, 411001</em>), या नीचे दिए उदाहरण चुनें:</p>`
+        ),
+        [],
+        [
+          { label: t('Laxmi Kirana, 411001 (Pune)', 'लक्ष्मी किराना, 411001 (पुणे)'), onclick: "submitOnboarding('Laxmi Kirana', '411001')" },
+          { label: t('Balaji Mart, 302001 (Jaipur)', 'बालाजी मार्ट, 302001 (जयपुर)'), onclick: "submitOnboarding('Balaji Mart', '302001')" },
+          { label: t('Om General Store, 452001', 'ओम जनरल स्टोर, 452001'), onclick: "submitOnboarding('Om General Store', '452001')" }
+        ]
+      );
+    }
+
+    function submitOnboarding(shopName, pinCode) {
+      state.shopName = shopName;
+      state.pinCode = pinCode;
+      state.distributor = DISTRIBUTOR_MAP[pinCode] || {
+        name: 'Nearest Regional Sub-Stockist',
+        phone: '+91 98100 00000',
+        eta: 'Within 24 hrs'
+      };
+      state.step = 'main_menu';
+
+      addUserBubble(`${shopName}, ${pinCode}`);
+
+      // Show sticky context strip
+      const strip = document.getElementById('context-strip');
+      strip.classList.remove('hidden');
+      document.getElementById('context-shop-dist').textContent = `${shopName} → ${state.distributor.name}`;
+
+      showBotReply(
+        t(
+          `<p>✅ <strong>Store Verified!</strong></p>
+           <div class="bg-light-surface-container-low p-gutter-sm rounded-sm border border-light-outline-variant text-body-sm space-y-gutter-xs">
+             <div><strong>Shop:</strong> ${escapeHtml(shopName)} (<span class="font-mono">${pinCode}</span>)</div>
+             <div><strong>Mapped Distributor:</strong> ${state.distributor.name}</div>
+             <div><strong>Delivery SLA:</strong> ${state.distributor.eta}</div>
+             <div class="text-light-primary font-semibold">✨ Active Benefit: +1.5% Monthly Velocity &amp; Freshness Rebate</div>
+           </div>
+           <p>How can I help your store today?</p>`,
+          `<p>✅ <strong>दुकान सत्यापित हो गई!</strong></p>
+           <div class="bg-light-surface-container-low p-gutter-sm rounded-sm border border-light-outline-variant text-body-sm space-y-gutter-xs">
+             <div><strong>दुकान:</strong> ${escapeHtml(shopName)} (<span class="font-mono">${pinCode}</span>)</div>
+             <div><strong>डिस्ट्रीब्यूटर:</strong> ${state.distributor.name}</div>
+             <div><strong>डिलीवरी:</strong> 24 घंटे के भीतर</div>
+             <div class="text-light-primary font-semibold">✨ सक्रिय लाभ: +1.5% मासिक वेलोसिटी और फ्रेशनेस रिबेट</div>
+           </div>
+           <p>आज हम आपकी क्या मदद कर सकते हैं?</p>`
+        ),
+        getMainMenuButtons(),
+        getMainMenuChips()
+      );
+    }
+
+    function getMainMenuButtons() {
+      return [
+        { label: t('1. Order GT Packs (5 Exclusive SKUs)', '1. GT पैक ऑर्डर करें (5 एक्सक्लूसिव पैक)'), icon: 'inventory_2', onclick: 'openCatalogSheet()' },
+        { label: t('2. Repeat Last Order (1-Tap)', '2. पिछला ऑर्डर दोहराएं (1-टैप)'), icon: 'replay', onclick: 'handleRepeatOrder()' },
+        { label: t('3. Kirana QR Cashback (₹5–₹7 UPI)', '3. किराना QR कैशबैक (₹5–₹7 UPI)'), icon: 'qr_code_scanner', onclick: 'startQrCashback()' },
+        { label: t('4. Track Order & Rebates', '4. ऑर्डर और रिबेट ट्रैक करें'), icon: 'local_shipping', onclick: 'handleTrackOrder()' }
+      ];
+    }
+
+    function getMainMenuChips() {
+      return [
+        { label: t('Order GT Packs', 'GT पैक ऑर्डर'), onclick: 'openCatalogSheet()' },
+        { label: t('Repeat Order', 'पिछला ऑर्डर'), onclick: 'handleRepeatOrder()' },
+        { label: t('QR Cashback', 'QR कैशबैक'), onclick: 'startQrCashback()' },
+        { label: t('Track & Rebates', 'ऑर्डर ट्रैक'), onclick: 'handleTrackOrder()' }
+      ];
+    }
+
+    function showMainMenuAgain() {
+      showBotReply(
+        t('<strong>Main Menu</strong> — Tap an option below:', '<strong>मुख्य मेनू</strong> — नीचे से एक विकल्प चुनें:'),
+        getMainMenuButtons(),
+        getMainMenuChips()
+      );
+    }
+
+    // --- 1. Order GT Packs (Catalog Sheet) ---
+    function openCatalogSheet() {
+      if (state.step !== 'main_menu' && state.step !== 'qr_cashback') {
+        submitOnboarding('Laxmi Kirana', '411001');
+      }
+      document.getElementById('catalog-title').textContent = t('GT-Exclusive Catalog', 'GT-एक्सक्लूसिव कैटलॉग');
+      document.getElementById('catalog-subtitle').textContent = t('Kirana-only packs · Barred from Quick Commerce', 'केवल किराना स्टोर के लिए · क्विक कॉमर्स से बाहर');
+      renderCatalogItems();
+      updateCartFooter();
+      document.getElementById('catalog-sheet').classList.remove('hidden');
+    }
+
+    function closeCatalogSheet() {
+      document.getElementById('catalog-sheet').classList.add('hidden');
+    }
+
+    function renderCatalogItems() {
+      const container = document.getElementById('catalog-items');
+      container.innerHTML = SKUS.map(sku => {
+        const qty = state.cart[sku.id] || 0;
+        return `
+          <article
+            data-component-id="card-action"
+            data-component-type="card"
+            data-component-variant="action"
+            class="bg-light-surface-container-lowest rounded-md p-gutter-md border border-light-outline-variant flex flex-col gap-gutter-xs"
+          >
+            <div class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">${t(sku.nameEn, sku.nameHi)}</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">${t(sku.packEn, sku.packHi)}</p>
+              </div>
+              <span class="shrink-0 px-gutter-sm py-gutter-xs rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-sm">
+                GT-Only
+              </span>
+            </div>
+
+            <div class="flex items-center justify-between pt-gutter-xs">
+              <div>
+                <span class="font-mono text-title-md text-light-on-surface tabular-nums">${formatINR(sku.price)}</span>
+                <span class="font-body text-body-sm text-light-primary font-semibold ml-gutter-xs">
+                  ${t(`Margin: ${sku.margin} + 1.5%`, `मार्जिन: ${sku.margin} + 1.5%`)}
+                </span>
+              </div>
+
+              <div class="flex items-center gap-gutter-xs">
+                ${qty > 0 ? `
+                  <button type="button" onclick="adjustCart('${sku.id}', -1)" class="w-8 h-8 rounded-sm border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-label text-label-lg flex items-center justify-center">-</button>
+                  <span class="w-6 text-center font-mono text-mono-sm tabular-nums">${qty}</span>
+                  <button type="button" onclick="adjustCart('${sku.id}', 1)" class="w-8 h-8 rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg flex items-center justify-center">+</button>
+                ` : `
+                  <button type="button" onclick="adjustCart('${sku.id}', 1)" class="px-gutter-md py-gutter-xs rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm">
+                    + ${t('Add', 'जोड़ें')}
+                  </button>
+                `}
+              </div>
+            </div>
+            <p class="font-body text-label-sm text-light-on-surface-variant">${t(sku.highlightEn, sku.highlightHi)}</p>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function adjustCart(skuId, delta) {
+      const next = (state.cart[skuId] || 0) + delta;
+      if (next <= 0) {
+        delete state.cart[skuId];
+      } else {
+        state.cart[skuId] = next;
+      }
+      renderCatalogItems();
+      updateCartFooter();
+    }
+
+    function updateCartFooter() {
+      let total = 0;
+      let count = 0;
+      for (const [id, qty] of Object.entries(state.cart)) {
+        const sku = SKUS.find(s => s.id === id);
+        if (sku) {
+          total += sku.price * qty;
+          count += qty;
+        }
+      }
+      const rebate = total * 0.015;
+      document.getElementById('cart-subtotal').textContent = formatINR(total);
+      document.getElementById('cart-rebate').textContent = formatINR(rebate);
+
+      const btn = document.getElementById('confirm-cart-btn');
+      const label = document.getElementById('confirm-cart-label');
+      if (count > 0) {
+        btn.disabled = false;
+        label.textContent = t(`Confirm Order (${count} items · ${formatINR(total)})`, `ऑर्डर कन्फर्म करें (${count} आइटम · ${formatINR(total)})`);
+      } else {
+        btn.disabled = true;
+        label.textContent = t('Select packs to order', 'ऑर्डर के लिए पैक चुनें');
+      }
+    }
+
+    function confirmCatalogOrder() {
+      const items = Object.entries(state.cart).map(([skuId, qty]) => ({ skuId, qty }));
+      if (items.length === 0) return;
+      closeCatalogSheet();
+      placeOrder(items, false);
+      state.cart = {};
+    }
+
+    // --- 2. Repeat Last Order ---
+    function handleRepeatOrder() {
+      addUserBubble(t('Repeat Last Order', 'पिछला ऑर्डर दोहराएं'));
+      let total = 0;
+      const lines = state.lastOrder.map(item => {
+        const sku = SKUS.find(s => s.id === item.skuId);
+        total += sku.price * item.qty;
+        return `• ${item.qty}× ${t(sku.nameEn, sku.nameHi)} (${formatINR(sku.price * item.qty)})`;
+      }).join('<br>');
+      const rebate = total * 0.015;
+
+      showBotReply(
+        t(
+          `<p><strong>Your Previous Basket:</strong></p>
+           <div class="bg-light-surface-container-low p-gutter-sm rounded-sm border border-light-outline-variant text-body-sm space-y-gutter-xs">
+             <div>${lines}</div>
+             <div class="pt-gutter-xs border-t border-light-outline-variant font-semibold">Total: ${formatINR(total)} (+${formatINR(rebate)} Velocity Rebate)</div>
+           </div>
+           <p>Confirm to route immediately to <strong>${state.distributor.name}</strong>?</p>`,
+          `<p><strong>आपका पिछला ऑर्डर:</strong></p>
+           <div class="bg-light-surface-container-low p-gutter-sm rounded-sm border border-light-outline-variant text-body-sm space-y-gutter-xs">
+             <div>${lines}</div>
+             <div class="pt-gutter-xs border-t border-light-outline-variant font-semibold">कुल: ${formatINR(total)} (+${formatINR(rebate)} वेलोसिटी रिबेट)</div>
+           </div>
+           <p>क्या इसे तुरंत <strong>${state.distributor.name}</strong> को भेजें?</p>`
+        ),
+        [
+          { label: t('Confirm Repeat Order', 'रिपीट ऑर्डर कन्फर्म करें'), icon: 'check_circle', onclick: 'confirmRepeatOrder()' },
+          { label: t('Modify in Catalog', 'कैटलॉग में बदलें'), icon: 'edit', onclick: 'openCatalogSheet()' }
+        ],
+        getMainMenuChips()
+      );
+    }
+
+    function confirmRepeatOrder() {
+      placeOrder(state.lastOrder, true);
+    }
+
+    // --- Place Order + Generate Instant Distributor Alert ---
+    function placeOrder(items, isRepeat) {
+      let total = 0;
+      const summaryLines = items.map(item => {
+        const sku = SKUS.find(s => s.id === item.skuId);
+        total += sku.price * item.qty;
+        return `${item.qty}× ${sku.nameEn}`;
+      });
+      const rebate = total * 0.015;
+      const orderId = 'NCPL-' + Math.floor(1000 + Math.random() * 9000);
+
+      state.lastOrder = items;
+      state.accruedRebate += rebate;
+      state.orders.unshift({
+        id: orderId,
+        items,
+        total,
+        rebate,
+        statusEn: `Confirmed · Assigned to ${state.distributor.name}`,
+        statusHi: `कन्फर्म · ${state.distributor.name} को भेजा गया`
+      });
+
+      const alertObj = {
+        orderId,
+        shopName: state.shopName,
+        pinCode: state.pinCode,
+        distributor: state.distributor.name,
+        items: summaryLines,
+        total,
+        rebate,
+        time: nowTime()
+      };
+      state.alerts.unshift(alertObj);
+      updateAlertBadge();
+
+      addUserBubble(isRepeat ? t('Confirm Repeat Order', 'रिपीट ऑर्डर कन्फर्म करें') : t(`Confirm Order (${formatINR(total)})`, `ऑर्डर कन्फर्म (${formatINR(total)})`));
+
+      showBotReply(
+        t(
+          `<p>🎉 <strong>Order Confirmed! (#${orderId})</strong></p>
+           <p>Your order of <strong>${formatINR(total)}</strong> has been routed to <strong>${state.distributor.name}</strong> for <strong>24-hour delivery</strong>.</p>
+           <p class="text-light-primary font-semibold">+${formatINR(rebate)} added to your Monthly Velocity Rebate!</p>
+           <div class="mt-gutter-sm p-gutter-sm rounded-sm bg-light-tertiary-container text-light-on-tertiary-container text-body-sm space-y-gutter-xs">
+             <div class="font-semibold flex items-center gap-gutter-xs">
+               <span class="material-symbols-outlined text-body-md">notifications_active</span>
+               Instant Distributor Alert Sent
+             </div>
+             <div><strong>To:</strong> ${state.distributor.name}</div>
+             <div><strong>Shop:</strong> ${escapeHtml(state.shopName)} (${state.pinCode})</div>
+             <div><strong>Items:</strong> ${summaryLines.join(', ')}</div>
+             <div><strong>Invoice:</strong> ${formatINR(total)} · Dispatch within 24h</div>
+           </div>`,
+          `<p>🎉 <strong>ऑर्डर कन्फर्म हो गया! (#${orderId})</strong></p>
+           <p>आपका <strong>${formatINR(total)}</strong> का ऑर्डर <strong>${state.distributor.name}</strong> को <strong>24 घंटे की डिलीवरी</strong> के लिए भेज दिया गया है।</p>
+           <p class="text-light-primary font-semibold">+${formatINR(rebate)} आपके मासिक वेलोसिटी रिबेट में जोड़ा गया!</p>
+           <div class="mt-gutter-sm p-gutter-sm rounded-sm bg-light-tertiary-container text-light-on-tertiary-container text-body-sm space-y-gutter-xs">
+             <div class="font-semibold flex items-center gap-gutter-xs">
+               <span class="material-symbols-outlined text-body-md">notifications_active</span>
+               डिस्ट्रीब्यूटर को तुरंत अलर्ट भेजा गया
+             </div>
+             <div><strong>डिस्ट्रीब्यूटर:</strong> ${state.distributor.name}</div>
+             <div><strong>दुकान:</strong> ${escapeHtml(state.shopName)} (${state.pinCode})</div>
+             <div><strong>आइटम:</strong> ${summaryLines.join(', ')}</div>
+             <div><strong>बिल राशि:</strong> ${formatINR(total)} · 24 घंटे में डिस्पैच</div>
+           </div>`
+        ),
+        [
+          { label: t('Back to Main Menu', 'मुख्य मेनू पर जाएं'), icon: 'menu', onclick: 'showMainMenuAgain()' }
+        ],
+        getMainMenuChips()
+      );
+    }
+
+    // --- 3. Kirana QR Cashback ---
+    function startQrCashback() {
+      state.step = 'qr_cashback';
+      addUserBubble(t('Kirana QR Cashback', 'किराना QR कैशबैक'));
+      showBotReply(
+        t(
+          `<p>💸 <strong>Kirana QR Cashback (₹5–₹7 Instant UPI)</strong></p>
+           <p>Enter the <strong>8-digit code</strong> printed inside any GT-exclusive <strong>₹45 Masala Chivda</strong> pack (e.g. <span class="font-mono">NCPL4582</span>):</p>`,
+          `<p>💸 <strong>किराना QR कैशबैक (₹5–₹7 तुरंत UPI)</strong></p>
+           <p>GT-एक्सक्लूसिव <strong>₹45 मसाला चिवड़ा</strong> पैक के अंदर छपा <strong>8-अंकों का कोड</strong> दर्ज करें (उदा. <span class="font-mono">NCPL4582</span>):</p>`
+        ),
+        [],
+        [
+          { label: 'NCPL4582 (Valid)', onclick: "verifyQrCode('NCPL4582')" },
+          { label: 'NCPL7719 (Valid)', onclick: "verifyQrCode('NCPL7719')" },
+          { label: 'NCPL0001 (Already Used)', onclick: "verifyQrCode('NCPL0001')" }
+        ]
+      );
+    }
+
+    function verifyQrCode(code) {
+      const clean = code.trim().toUpperCase();
+      addUserBubble(clean);
+      state.step = 'main_menu';
+
+      if (!/^[A-Z0-9]{8}$/.test(clean)) {
+        state.step = 'qr_cashback';
+        showBotReply(
+          t(
+            `<p>⚠️ Please enter a valid <strong>8-character code</strong> (letters &amp; numbers, like <span class="font-mono">NCPL4582</span>).</p>`,
+            `<p>⚠️ कृपया सही <strong>8-अंकों का कोड</strong> दर्ज करें (जैसे <span class="font-mono">NCPL4582</span>)।</p>`
+          ),
+          [],
+          [{ label: 'NCPL4582 (Valid)', onclick: "verifyQrCode('NCPL4582')" }]
+        );
+        return;
+      }
+
+      if (state.usedQrCodes.has(clean)) {
+        showBotReply(
+          t(
+            `<p>❌ Code <span class="font-mono font-semibold">${clean}</span> has <strong>already been redeemed</strong>. Please try a fresh code from another ₹45 Masala Chivda pack.</p>`,
+            `<p>❌ कोड <span class="font-mono font-semibold">${clean}</span> का <strong>पहले ही उपयोग हो चुका है</strong>। कृपया दूसरे ₹45 मसाला चिवड़ा पैक का नया कोड डालें।</p>`
+          ),
+          [
+            { label: t('Try Another Code', 'दूसरा कोड डालें'), icon: 'qr_code_scanner', onclick: 'startQrCashback()' },
+            { label: t('Back to Main Menu', 'मुख्य मेनू'), icon: 'menu', onclick: 'showMainMenuAgain()' }
+          ],
+          getMainMenuChips()
+        );
+        return;
+      }
+
+      state.usedQrCodes.add(clean);
+      state.cashbackTotal += 6;
+      showBotReply(
+        t(
+          `<p>✅ <strong>₹6 Instant UPI Cashback Credited!</strong></p>
+           <p>Code <span class="font-mono font-semibold">${clean}</span> verified for <strong>₹45 Masala Chivda</strong>. ₹6 has been sent to your registered UPI ID.</p>
+           <p class="text-light-primary font-semibold">Total QR Cashback Earned Today: ${formatINR(state.cashbackTotal)}</p>`,
+          `<p>✅ <strong>₹6 तुरंत UPI कैशबैक मिल गया!</strong></p>
+           <p>कोड <span class="font-mono font-semibold">${clean}</span> (₹45 मसाला चिवड़ा) सत्यापित हो गया है। आपके UPI खाते में ₹6 भेज दिए गए हैं।</p>
+           <p class="text-light-primary font-semibold">आज का कुल QR कैशबैक: ${formatINR(state.cashbackTotal)}</p>`
+        ),
+        [
+          { label: t('Scan Another QR Code', 'एक और कोड डालें'), icon: 'qr_code_scanner', onclick: 'startQrCashback()' },
+          { label: t('Back to Main Menu', 'मुख्य मेनू'), icon: 'menu', onclick: 'showMainMenuAgain()' }
+        ],
+        getMainMenuChips()
+      );
+    }
+
+    // --- 4. Track Order & Rebates ---
+    function handleTrackOrder() {
+      addUserBubble(t('Track Order & Rebates', 'ऑर्डर और रिबेट ट्रैक करें'));
+      const latest = state.orders[0];
+      showBotReply(
+        t(
+          `<p>📦 <strong>Live Order &amp; Rebate Summary</strong></p>
+           <div class="bg-light-surface-container-low p-gutter-sm rounded-sm border border-light-outline-variant text-body-sm space-y-gutter-xs">
+             <div><strong>Latest Order:</strong> #${latest.id} (${formatINR(latest.total)})</div>
+             <div><strong>Status:</strong> ${latest.statusEn}</div>
+             <div><strong>Distributor:</strong> ${state.distributor.name}</div>
+             <div class="pt-gutter-xs border-t border-light-outline-variant text-light-primary font-semibold">
+               💰 Accrued Monthly 1.5% Rebate: ${formatINR(state.accruedRebate)}
+             </div>
+           </div>`,
+          `<p>📦 <strong>लाइव ऑर्डर और रिबेट विवरण</strong></p>
+           <div class="bg-light-surface-container-low p-gutter-sm rounded-sm border border-light-outline-variant text-body-sm space-y-gutter-xs">
+             <div><strong>नवीनतम ऑर्डर:</strong> #${latest.id} (${formatINR(latest.total)})</div>
+             <div><strong>स्थिति:</strong> ${latest.statusHi}</div>
+             <div><strong>डिस्ट्रीब्यूटर:</strong> ${state.distributor.name}</div>
+             <div class="pt-gutter-xs border-t border-light-outline-variant text-light-primary font-semibold">
+               💰 कुल मासिक 1.5% रिबेट: ${formatINR(state.accruedRebate)}
+             </div>
+           </div>`
+        ),
+        [
+          { label: t(`Contact ${state.distributor.name}`, `संपर्क करें: ${state.distributor.name}`), icon: 'call', onclick: 'contactDistributor()' },
+          { label: t('Back to Main Menu', 'मुख्य मेनू'), icon: 'menu', onclick: 'showMainMenuAgain()' }
+        ],
+        getMainMenuChips()
+      );
+    }
+
+    function contactDistributor() {
+      addUserBubble(t('Contact Distributor', 'डिस्ट्रीब्यूटर से संपर्क करें'));
+      showBotReply(
+        t(
+          `<p>📞 <strong>${state.distributor.name}</strong></p>
+           <p>Direct Dispatch Desk: <span class="font-mono font-semibold">${state.distributor.phone}</span></p>
+           <p>Your Pin Code (<span class="font-mono">${state.pinCode}</span>) is prioritized for 24-hour delivery.</p>`,
+          `<p>📞 <strong>${state.distributor.name}</strong></p>
+           <p>डिस्पैच हेल्पलाइन: <span class="font-mono font-semibold">${state.distributor.phone}</span></p>
+           <p>आपका पिन कोड (<span class="font-mono">${state.pinCode}</span>) 24-घंटे की डिलीवरी के लिए सक्रिय है।</p>`
+        ),
+        [{ label: t('Back to Main Menu', 'मुख्य मेनू'), icon: 'menu', onclick: 'showMainMenuAgain()' }],
+        getMainMenuChips()
+      );
+    }
+
+    // --- Distributor Alert Log Modal ---
+    function updateAlertBadge() {
+      const badge = document.getElementById('alert-count-badge');
+      if (state.alerts.length > 0) {
+        badge.textContent = state.alerts.length;
+        badge.classList.remove('hidden');
+        badge.classList.add('inline-flex');
+      } else {
+        badge.classList.add('hidden');
+        badge.classList.remove('inline-flex');
+      }
+    }
+
+    function openDistributorAlertModal() {
+      const list = document.getElementById('alert-list');
+      if (state.alerts.length > 0) {
+        list.innerHTML = state.alerts.map(a => `
+          <article class="bg-light-surface-container-low rounded-md p-gutter-md border border-light-outline-variant space-y-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-sm text-light-primary font-semibold">#${a.orderId}</span>
+              <span class="font-body text-label-sm text-light-on-surface-variant">${a.time}</span>
+            </div>
+            <div class="font-title text-title-md text-light-on-surface">To: ${a.distributor}</div>
+            <div class="font-body text-body-sm text-light-on-surface-variant">Shop: ${escapeHtml(a.shopName)} · Pin ${a.pinCode}</div>
+            <div class="font-body text-body-sm text-light-on-surface">Items: ${a.items.join(', ')}</div>
+            <div class="pt-gutter-xs border-t border-light-outline-variant flex items-center justify-between font-label text-label-sm">
+              <span>Invoice: <strong class="font-mono">${formatINR(a.total)}</strong></span>
+              <span class="text-light-primary">24h Dispatch SLA</span>
+            </div>
+          </article>
+        `).join('');
+      }
+      document.getElementById('alert-modal').classList.remove('hidden');
+    }
+
+    function closeDistributorAlertModal() {
+      document.getElementById('alert-modal').classList.add('hidden');
+    }
+
+    // --- Free-text Chat Input Handler ---
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      const input = document.getElementById('chat-input');
+      const val = input.value.trim();
+      if (!val) return;
+      input.value = '';
+
+      if (val.toLowerCase() === 'hi' || val.toLowerCase() === 'hello' || val.toLowerCase() === 'namaste') {
+        resetConversation();
+        return;
+      }
+
+      if (state.step === 'lang_select') {
+        if (val.toLowerCase().includes('hi') || val.includes('हि')) {
+          selectLanguage('hi');
+        } else {
+          selectLanguage('en');
+        }
+        return;
+      }
+
+      if (state.step === 'onboarding_shop') {
+        const pinMatch = val.match(/\b(\d{6})\b/);
+        const pin = pinMatch ? pinMatch[1] : '411001';
+        const shop = val.replace(/\b\d{6}\b/, '').replace(/[,|-]/g, '').trim() || 'Shree Kirana Store';
+        submitOnboarding(shop, pin);
+        return;
+      }
+
+      if (state.step === 'qr_cashback') {
+        verifyQrCode(val);
+        return;
+      }
+
+      // Main menu text fallback
+      addUserBubble(val);
+      const lower = val.toLowerCase();
+      if (lower.includes('order') || lower.includes('pack') || lower.includes('catalog')) {
+        openCatalogSheet();
+      } else if (lower.includes('repeat')) {
+        handleRepeatOrder();
+      } else if (lower.includes('qr') || lower.includes('cashback')) {
+        startQrCashback();
+      } else if (lower.includes('track') || lower.includes('rebate')) {
+        handleTrackOrder();
+      } else {
+        showMainMenuAgain();
+      }
+    }
+
+    // Start on load
+    initConversation();
+  </script>
+
+
+</body></html>

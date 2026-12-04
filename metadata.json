@@ -1,0 +1,6 @@
+{
+  "name": "Nandan Kirana Sahayak",
+  "description": "NCPL GT-Exclusive WhatsApp ordering, QR cashback, and 24-hour distributor dispatch assistant for kirana stores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
